@@ -2,6 +2,10 @@
 
 Lục Văn Khoa · 23020748 · K68E-RE · 2026
 
+Kho GitHub công khai: https://github.com/23020748-cmyk/pacman-ai-uet-23020748
+
+Tải tệp `Pacman_UET_LucVanKhoa_23020748.zip` trong kho và giải nén để có đầy đủ cấu trúc mã nguồn, dữ liệu, trọng số và kết quả. Báo cáo Word được lưu riêng để dễ tải. Các lệnh bên dưới chạy trong thư mục vừa giải nén.
+
 Triển khai Project 1, 2, 3 và 5 trên mã khung UC Berkeley CS188 Spring 2026. Mỗi dự án giữ một thư mục riêng để tránh xung đột các module cùng tên. Giữ nguyên thông tin bản quyền và ghi nhận tác giả trong mã gốc. Bộ bài được xây dựng với hỗ trợ Codex; phần khai báo công cụ AI của học phần cần phản ánh việc hỗ trợ này.
 
 ## Cài đặt
